@@ -1,6 +1,6 @@
 {
- "key": "be460ea1",
- "stars": 6,
+ "key": "dfb3a8da",
+ "stars": 5,
  "contributions": 108,
  "repos": 9,
  "followers": 0,
@@ -171,21 +171,12 @@
    "url": "https://github.com/xokeza/KeeplyGram",
    "text": "Open-source, unofficial Telegram client for Android with advanced customization, media tools and plugin support.",
    "fork": false,
-   "stars": 2,
+   "stars": 1,
    "language": null,
    "topics": []
   }
  ],
  "all": [
-  {
-   "name": "KeeplyGram",
-   "url": "https://github.com/xokeza/KeeplyGram",
-   "text": "Open-source, unofficial Telegram client for Android with advanced customization, media tools and plugin support.",
-   "fork": false,
-   "stars": 2,
-   "language": null,
-   "topics": []
-  },
   {
    "name": "Amour",
    "url": "https://github.com/xokeza/Amour",
@@ -220,6 +211,15 @@
    "fork": false,
    "stars": 1,
    "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "KeeplyGram",
+   "url": "https://github.com/xokeza/KeeplyGram",
+   "text": "Open-source, unofficial Telegram client for Android with advanced customization, media tools and plugin support.",
+   "fork": false,
+   "stars": 1,
+   "language": null,
    "topics": []
   },
   {
